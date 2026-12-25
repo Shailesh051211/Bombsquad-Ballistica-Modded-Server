@@ -17,7 +17,7 @@ host_name = " BCSv2 "
 whitelist = false
 
 # Whether to use BombSquad V2 account system.
-use_v2_account = true
+use_v2_account = false
 
 # Use SQLite database engine for storing player data and statistics.
 use_sqlite = true
