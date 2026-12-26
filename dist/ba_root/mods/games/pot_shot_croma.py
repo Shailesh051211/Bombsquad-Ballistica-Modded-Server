@@ -1,5 +1,18 @@
 # ba_meta require api 9
 
+"""
+    by shailesh
+    discord: shailesh_gabu_11/shailesh
+
+    version: 1.0.0
+
+    This meaning is all about throwing.
+    Throw your island orb to the moving pot.
+    The team with most inside orbs wins the game.
+
+    get grasp by playing :)
+"""
+
 from __future__ import annotations
 from typing import override, TYPE_CHECKING
 
